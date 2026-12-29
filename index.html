@@ -3,111 +3,495 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Official personal portfolio of Bicitra Deb Nath — student from Bangladesh exploring programming, Mandarin Chinese, and digital creativity." />
-  <title>Bicitra Deb Nath | Personal Portfolio</title>
+  
+  <!-- Primary SEO Meta Tags -->
+  <title>BICITRA DEB NATH | Official Personal Website & Portfolio</title>
+  <meta name="title" content="BICITRA DEB NATH | Official Personal Website & Portfolio" />
+  <meta name="description" content="Official personal website and portfolio of Bicitra Deb Nath (বিচিত্র দেব নাথ) — a student from Bangladesh exploring programming, Mandarin Chinese, digital creativity, and technology." />
+  <meta name="keywords" content="Bicitra Deb Nath, BICITRA DEB NATH, Bicitra, বিচিত্র দেব নাথ, Bicitra Deb Nath Portfolio, mkbicitra-web, GolpoToon World, Bangladesh Student Programmer" />
+  <meta name="author" content="Bicitra Deb Nath" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://github.io" />
+
+  <!-- Open Graph / Facebook / Social Media SEO -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://github.io" />
+  <meta property="og:title" content="BICITRA DEB NATH | Official Personal Website & Portfolio" />
+  <meta property="og:description" content="Hello! I'm Bicitra Deb Nath, a student from Bangladesh. Explore my skills, projects, and journey in programming and Mandarin Chinese." />
+  <meta property="og:image" content="https://github.io" />
+
+  <!-- Twitter Card SEO -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://github.io" />
+  <meta name="twitter:title" content="BICITRA DEB NATH | Official Personal Website & Portfolio" />
+  <meta name="twitter:description" content="Official personal portfolio of Bicitra Deb Nath from Bangladesh." />
+  <meta name="twitter:image" content="https://github.io" />
+
+  <!-- Google Structured Data (JSON-LD) for Name Search Ranking -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Bicitra Deb Nath",
+    "alternateName": ["BICITRA DEB NATH", "বিচিত্র দেব নাথ", "Bicitra"],
+    "url": "https://github.io",
+    "image": "https://github.io",
+    "jobTitle": "Student & Aspiring Programmer",
+    "nationality": "Bangladeshi",
+    "email": "mailto:bicitradebnath52@gmail.com",
+    "knowsLanguage": ["Bengali", "English", "Mandarin Chinese"],
+    "description": "Bicitra Deb Nath is a secondary-level student from Bangladesh passionate about programming, Mandarin Chinese, and digital creativity."
+  }
+  </script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://googleapis.com" />
+  <link rel="preconnect" href="https://gstatic.com" crossorigin />
+  <link href="https://googleapis.com" rel="stylesheet" />
+
   <style>
-    :root { --bg: #070d1f; --card: #0f1936; --accent: #38bdf8; --text: #f1f5f9; --muted: #94a3b8; }
-    * { box-sizing: border-box; margin: 0; padding: 0; scroll-behavior: smooth; }
-    body { font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
-    header { display: flex; justify-content: space-between; align-items: center; padding: 1.2rem 8%; background: rgba(7,13,31,0.9); position: sticky; top: 0; border-bottom: 1px solid #1e293b; }
-    .logo { font-weight: 800; font-size: 1.3rem; color: var(--accent); letter-spacing: 1px; }
-    nav a { color: var(--muted); text-decoration: none; margin-left: 1.2rem; font-size: 0.9rem; }
-    nav a:hover { color: var(--accent); }
-    .hero { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; padding: 4rem 8%; gap: 2rem; }
-    .hero-text { max-width: 560px; }
-    .tag { color: var(--accent); font-size: 0.8rem; font-weight: 700; letter-spacing: 2px; }
-    h1 { font-size: 2.6rem; margin: 0.6rem 0 1rem; }
-    .profile-pic { width: 185px; height: 185px; border-radius: 50%; object-fit: cover; border: 3px solid var(--accent); box-shadow: 0 0 25px rgba(56,189,248,0.3); }
-    section { padding: 3rem 8%; }
-    .sec-num { color: var(--accent); font-size: 0.8rem; font-weight: 700; }
-    h2 { font-size: 1.7rem; margin-bottom: 1.2rem; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1.2rem; }
-    .card { background: var(--card); padding: 1.4rem; border-radius: 12px; border: 1px solid #1e293b; }
-    .card h3 { color: var(--accent); margin-bottom: 0.5rem; font-size: 1.1rem; }
-    .btn { display: inline-block; margin-top: 1rem; padding: 0.75rem 1.4rem; background: var(--accent); color: #070d1f; font-weight: 700; border-radius: 8px; text-decoration: none; }
-    footer { text-align: center; padding: 2rem 8%; color: var(--muted); border-top: 1px solid #1e293b; font-size: 0.85rem; }
+    :root {
+      --bg-primary: #060b19;
+      --bg-secondary: #0b132b;
+      --bg-card: rgba(17, 28, 58, 0.7);
+      --border-color: rgba(56, 189, 248, 0.18);
+      --accent-blue: #38bdf8;
+      --accent-indigo: #6366f1;
+      --text-primary: #f8fafc;
+      --text-secondary: #94a3b8;
+      --text-muted: #64748b;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', 'Noto Sans Bengali', sans-serif;
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    /* Ambient Background Glow */
+    body::before {
+      content: '';
+      position: fixed;
+      top: -15%;
+      left: -10%;
+      width: 500px;
+      height: 500px;
+      background: radial-gradient(circle, rgba(56, 189, 248, 0.12) 0%, transparent 70%);
+      z-index: -1;
+      pointer-events: none;
+    }
+
+    body::after {
+      content: '';
+      position: fixed;
+      bottom: -15%;
+      right: -10%;
+      width: 500px;
+      height: 500px;
+      background: radial-gradient(circle, rgba(99, 102, 241, 0.12) 0%, transparent 70%);
+      z-index: -1;
+      pointer-events: none;
+    }
+
+    /* Navigation */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(6, 11, 25, 0.85);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .nav-container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 1rem 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .logo {
+      font-size: 1.4rem;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      color: var(--text-primary);
+      text-decoration: none;
+    }
+
+    .logo span {
+      color: var(--accent-blue);
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1.4rem;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--text-secondary);
+      font-size: 0.92rem;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: var(--accent-blue);
+    }
+
+    /* Container */
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 5rem 0 4rem;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      align-items: center;
+      gap: 3rem;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      color: var(--accent-blue);
+      background: rgba(56, 189, 248, 0.1);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      padding: 0.4rem 0.9rem;
+      border-radius: 50px;
+      margin-bottom: 1.2rem;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: 800;
+      line-height: 1.2;
+      margin-bottom: 1rem;
+      background: linear-gradient(135deg, #ffffff 30%, #38bdf8 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero p {
+      color: var(--text-secondary);
+      font-size: 1.08rem;
+      margin-bottom: 2rem;
+      max-width: 560px;
+    }
+
+    .hero p strong {
+      color: var(--text-primary);
+    }
+
+    .btn-primary {
+      display: inline-block;
+      background: linear-gradient(135deg, #0284c7, #4f46e5);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 0.85rem 1.8rem;
+      border-radius: 10px;
+      box-shadow: 0 8px 25px rgba(2, 132, 199, 0.3);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 30px rgba(56, 189, 248, 0.4);
+    }
+
+    .hero-image-wrapper {
+      display: flex;
+      justify-content: center;
+    }
+
+    .hero-image-frame {
+      position: relative;
+      width: 280px;
+      height: 280px;
+      border-radius: 50%;
+      padding: 6px;
+      background: linear-gradient(135deg, var(--accent-blue), var(--accent-indigo));
+      box-shadow: 0 0 40px rgba(56, 189, 248, 0.25);
+    }
+
+    .hero-image-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 4px solid var(--bg-primary);
+    }
+
+    /* Sections */
+    section {
+      padding: 4rem 0;
+      border-top: 1px solid rgba(148, 163, 184, 0.08);
+    }
+
+    .section-tag {
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      color: var(--accent-blue);
+      margin-bottom: 0.4rem;
+      display: block;
+    }
+
+    .section-title {
+      font-size: 1.9rem;
+      font-weight: 700;
+      margin-bottom: 2rem;
+      color: var(--text-primary);
+    }
+
+    /* Cards & Grids */
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      padding: 1.8rem;
+      backdrop-filter: blur(10px);
+      transition: transform 0.3s ease, border-color 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(56, 189, 248, 0.45);
+    }
+
+    .card h3 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin-bottom: 0.6rem;
+      color: var(--text-primary);
+    }
+
+    .card p {
+      color: var(--text-secondary);
+      font-size: 0.98rem;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.5rem;
+    }
+
+    /* Contact Box */
+    .contact-box {
+      text-align: center;
+      max-width: 650px;
+      margin: 0 auto;
+    }
+
+    .email-display {
+      display: inline-block;
+      margin: 1.2rem 0 1.6rem;
+      padding: 0.7rem 1.3rem;
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      color: var(--accent-blue);
+      font-weight: 600;
+      font-size: 1.05rem;
+      word-break: break-all;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 2.5rem 1.5rem;
+      border-top: 1px solid var(--border-color);
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding: 3.5rem 0 3rem;
+      }
+
+      .hero h1 {
+        font-size: 2.3rem;
+      }
+
+      .hero p {
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .hero-image-wrapper {
+        order: -1;
+      }
+
+      .hero-image-frame {
+        width: 220px;
+        height: 220px;
+      }
+
+      .grid-2 {
+        grid-template-columns: 1fr;
+      }
+    }
   </style>
 </head>
 <body>
+
+  <!-- Header & Navigation -->
   <header>
-    <div class="logo">BICITRA.</div>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#education">Education</a>
-      <a href="#skills">Skills</a>
-      <a href="#projects">Projects</a>
-      <a href="#dreams">Dreams</a>
-      <a href="#contact">Contact</a>
-    </nav>
+    <div class="nav-container">
+      <a href="#" class="logo">BICITRA<span>.</span></a>
+      <nav>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#dreams">Dreams</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
 
-  <div class="hero">
-    <div class="hero-text">
-      <div class="tag">PERSONAL WEBSITE & PORTFOLIO</div>
-      <h1>Welcome to My World.</h1>
-      <p>Hello! I'm <strong>Bicitra Deb Nath</strong>, a student from Bangladesh. I enjoy learning new things, exploring technology, and building my skills step by step.</p>
-      <a href="#contact" class="btn">Get in Touch →</a>
-    </div>
-    <img src="mk.jpg" alt="Bicitra Deb Nath" class="profile-pic" />
-  </div>
+  <main class="container">
+    <!-- Hero Section -->
+    <section class="hero" style="border-top: none;">
+      <div>
+        <span class="badge">PERSONAL WEBSITE &amp; PORTFOLIO</span>
+        <h1>Welcome to My World.</h1>
+        <p>
+          Hello! I'm <strong>Bicitra Deb Nath</strong>, a student from Bangladesh. I enjoy learning new things, exploring technology, and building my skills step by step.
+        </p>
+        <a href="#contact" class="btn-primary">Get in Touch &rarr;</a>
+      </div>
+      <div class="hero-image-wrapper">
+        <div class="hero-image-frame">
+          <img src="mk.jpg" alt="Bicitra Deb Nath - Official Portrait" />
+        </div>
+      </div>
+    </section>
 
-  <section id="about">
-    <div class="sec-num">01 / ABOUT</div>
-    <h2>About Me | আমার পরিচয়</h2>
-    <div class="card">
-      <h3>Bicitra Deb Nath</h3>
-      <p>I am a secondary-level student in Bangladesh. I'm curious about technology, creative work, and languages. Steady learning and consistent effort help me grow every day.</p>
-    </div>
-  </section>
+    <!-- 01 / About -->
+    <section id="about">
+      <span class="section-tag">01 / ABOUT</span>
+      <h2 class="section-title">About Me | আমার পরিচয়</h2>
+      <div class="card">
+        <h3>Bicitra Deb Nath</h3>
+        <p>
+          I am a secondary-level student in Bangladesh. I'm curious about technology, creative work, and languages. Steady learning and consistent effort help me grow every day.
+        </p>
+      </div>
+    </section>
 
-  <section id="education">
-    <div class="sec-num">02 / EDUCATION</div>
-    <h2>Education | পড়াশোনা</h2>
-    <div class="card">
-      <h3>Secondary Education</h3>
-      <p>Arts Group · Academic Goal: SSC 2028</p>
-    </div>
-  </section>
+    <!-- 02 / Education -->
+    <section id="education">
+      <span class="section-tag">02 / EDUCATION</span>
+      <h2 class="section-title">Education | পড়াশোনা</h2>
+      <div class="card">
+        <h3>Secondary Education</h3>
+        <p>Arts Group &middot; Academic Goal: SSC 2028</p>
+      </div>
+    </section>
 
-  <section id="skills">
-    <div class="sec-num">03 / SKILLS & LEARNING</div>
-    <h2>Skills & Learning | দক্ষতা ও শেখা</h2>
-    <div class="grid">
-      <div class="card"><h3>💻 Programming</h3><p>Exploring coding and web development fundamentals.</p></div>
-      <div class="card"><h3>🇨🇳 Mandarin Chinese</h3><p>Learning Mandarin vocabulary, pronunciation, and characters.</p></div>
-      <div class="card"><h3>🎨 Digital Creativity</h3><p>Creating AI-assisted storytelling and digital content.</p></div>
-      <div class="card"><h3>🌐 Technology</h3><p>Exploring websites, apps, and useful digital tools.</p></div>
-    </div>
-  </section>
+    <!-- 03 / Skills & Learning -->
+    <section id="skills">
+      <span class="section-tag">03 / SKILLS &amp; LEARNING</span>
+      <h2 class="section-title">Skills &amp; Learning | দক্ষতা ও শেখা</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>💻 Programming</h3>
+          <p>Exploring coding and web development fundamentals.</p>
+        </div>
+        <div class="card">
+          <h3>🇨🇳 Mandarin Chinese</h3>
+          <p>Learning Mandarin vocabulary, pronunciation, and characters.</p>
+        </div>
+        <div class="card">
+          <h3>🎨 Digital Creativity</h3>
+          <p>Creating AI-assisted storytelling and digital content.</p>
+        </div>
+        <div class="card">
+          <h3>🌐 Technology</h3>
+          <p>Exploring websites, apps, and useful digital tools.</p>
+        </div>
+      </div>
+    </section>
 
-  <section id="projects">
-    <div class="sec-num">04 / PROJECTS</div>
-    <h2>Creative Projects | সৃজনশীল কাজ</h2>
-    <div class="grid">
-      <div class="card"><h3>🎬 GolpoToon World</h3><p>A YouTube storytelling project exploring animated stories and creative characters.</p></div>
-      <div class="card"><h3>🌐 Personal Portfolio</h3><p>This website shares my learning journey, interests, and future goals.</p></div>
-    </div>
-  </section>
+    <!-- 04 / Projects -->
+    <section id="projects">
+      <span class="section-tag">04 / PROJECTS</span>
+      <h2 class="section-title">Creative Projects | সৃজনশীল কাজ</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>🎬 GolpoToon World</h3>
+          <p>A YouTube storytelling project exploring animated stories and creative characters.</p>
+        </div>
+        <div class="card">
+          <h3>🌐 Personal Portfolio</h3>
+          <p>This website shares my learning journey, interests, and future goals.</p>
+        </div>
+      </div>
+    </section>
 
-  <section id="dreams">
-    <div class="sec-num">05 / FUTURE</div>
-    <h2>My Dreams | আমার স্বপ্ন</h2>
-    <div class="grid">
-      <div class="card"><h3>💻 Future Programmer</h3><p>Building strong programming skills and creating helpful software.</p></div>
-      <div class="card"><h3>🇨🇳 A Dream Called China</h3><p>Visiting China to experience its culture and advance my Mandarin skills.</p></div>
-    </div>
-  </section>
+    <!-- 05 / Future Dreams -->
+    <section id="dreams">
+      <span class="section-tag">05 / FUTURE</span>
+      <h2 class="section-title">My Dreams | আমার স্বপ্ন</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>💻 Future Programmer</h3>
+          <p>Building strong programming skills and creating helpful software.</p>
+        </div>
+        <div class="card">
+          <h3>🇨🇳 A Dream Called China</h3>
+          <p>Visiting China to experience its culture and advance my Mandarin skills.</p>
+        </div>
+      </div>
+    </section>
 
-  <section id="contact">
-    <div class="sec-num">06 / CONTACT</div>
-    <h2>Contact Me | যোগাযোগ</h2>
-    <div class="card">
-      <p>Have a question, idea, or just want to say hello? Feel free to email me directly:</p>
-      <p style="margin-top:0.6rem; color:#38bdf8; font-weight:600;">bicitradebnath52@gmail.com</p>
-      <a href="mailto:bicitradebnath52@gmail.com" class="btn">Send Email ✉️</a>
-    </div>
-  </section>
+    <!-- 06 / Contact -->
+    <section id="contact">
+      <span class="section-tag">06 / CONTACT</span>
+      <h2 class="section-title">Contact Me | যোগাযোগ</h2>
+      <div class="card contact-box">
+        <p>Have a question, idea, or just want to say hello? Feel free to email me directly:</p>
+        <div class="email-display">bicitradebnath52@gmail.com</div>
+        <br />
+        <a href="mailto:bicitradebnath52@gmail.com" class="btn-primary">Send Email &#9993;</a>
+      </div>
+    </section>
+  </main>
 
-  <footer>BICITRA DEB NATH · Bangladesh 🇧🇩 · © 2026</footer>
+  <!-- Footer -->
+  <footer>
+    <p>BICITRA DEB NATH &middot; Bangladesh 🇧🇩 &middot; &copy; 2026</p>
+  </footer>
+
 </body>
 </html>
